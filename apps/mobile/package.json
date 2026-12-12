@@ -60,16 +60,16 @@
   },
   "devDependencies": {
     "@react-native/jest-preset": "^0.88.1",
-    "@testing-library/react-native": "^14.1.0",
+    "@testing-library/react-native": "^14.1.1",
     "@types/jest": "30.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/react": "~19.3.0",
     "eslint-config-expo": "~58.0.4",
     "expo-doctor": "^1.21.6",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.14",
     "openapi-typescript": "^7.13.0",
-    "test-renderer": "^1.3.1",
+    "test-renderer": "^1.3.2",
     "typescript": "~6.0.3"
   }
 }
